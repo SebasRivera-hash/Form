@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIO 1 y 2</title>
+    <link rel="stylesheet" href="./FV-Sebastian_1y2/style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1 class="logo">FORMULARIO</h1>
+        </header>
+        <form action method="get" name="Formulario">
+            <section class="sec-data">
+                <label for="Datos personales" class="nameSurname">Nombre y apellidos</label>
+                <input type="text" class="input-name" id="input-name" required>
+                <label for="">Numero de socio</label>
+                <input type="number" class="input-coworker" id="input-coworker" required>
+            </section>
+            <section class="sec-range">
+                    <label for="Reconocimiento">¿Como te enteraste de la actividad?
+                        <select class="input-activity" id="input-activity" required>
+                            <option value="">...</option>
+                            <option value="">Redes sociales</option>
+                            <option value="">Email</option>
+                            <option value="">Otros socios</option>
+                            <option value="">Carteleria</option>
+                            <option value="">Amigos/Familiares</option>
+                        </select>
+                    </label>
+                    <label for="Opinion">Grado de satisfacción con la actividad realizada:</label>
+                    <label for="">Insatisfecho<input type="range" class="input-range" value="0">Muy satisfecho</label>
+                    
+            </section>
+            </section>
+            <section class="sec-repeat">
+                <label for="Interes">¿Repetirias la actividad?</label>
+                <label for="Interes">
+                    <input type="checkbox" class="input-yes" id="input-yes">
+                    Si
+                </label>
+                <label for="Interes">
+                    <input type="checkbox" class="input-no" id="input-no">
+                    No
+                </label>
+            </section>
+            <section class="sec-activity">
+                <label for="">¿Que tipo de actividad te gustaria realizar?
+                </label>
+                <div class="activity">
+                    <label for="Actividad">
+                        <input type="checkbox" class="input-checkA">
+                        Juego de mesa
+                    </label>
+                    <label for="Actividad">
+                        <input type="checkbox" class="input-checkA">
+                        Ruta por la montaña
+                    </label>
+                    <label for="Actividad">
+                        <input type="checkbox" class="input-checkA">
+                        Sky
+                    </label>
+                    <label for="Actividad">
+                        <input type="checkbox" class="input-checkA">
+                        Visitar a unas termas
+                    </label>
+                    <label for="Actividad">
+                        <input type="checkbox" class="input-checkA">
+                        Otras
+                    </label>
+                </div>
+            </section>
+            <section class="sec-sugerence">
+                <label for="Sugerencias">Sugerencias</label>
+                <input type="text" class="input-sugerence">
+            </section>
+            <li id="error-name" class="errorName">Uno de los campos no esta rellenado</li>
+            <section class="sec-btn">
+                <button class="btn-submit" id="btn-submit">Enviar</button>
+                <button class="btn-refresh" value="restaurar" type="reset">Restablecer</button>
+            </section>
+        </form>
+    </main>
+    <script src="./FV-Sebastian_1y2/main.js"></script>
+</body>
+</html>

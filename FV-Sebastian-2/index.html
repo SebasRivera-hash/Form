@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIO 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box-circles">
+        <div class="circle1"></div>
+        <div class="circle2"></div>
+        <div class="circle3"></div>
+        <div class="circle4"></div>
+        <div class="circle5"></div>
+        <div class="circle6"></div>
+        <div class="circle7"></div>
+        <div class="circle8"></div>
+        <div class="circle9"></div>
+        <div class="circle10"></div>
+        <div class="circle11"></div>
+        <div class="circle12"></div>
+    </div>
+    <fieldset class="form1"><legend>INDIQUE SUS PREFERENCIAS POR FAVOR</legend>
+        <div class="box1">
+            <aside class="aside-box">FECHA:<p id="date-value" style="font-size: 16px;"></p></aside>
+            <div class="main-box">
+                <label for="date">Elija una fecha
+                <input type="date" class="input-date" id="input-date" minlength="3">
+                </label>
+                
+            </div>
+        </div>
+        <div class="box2">
+            <div class="main-box">
+                <aside class="aside-box">FICHERO</aside>
+                <label for="date">Elija un fichero
+                <input type="file" class="input-file">
+                </label>
+            </div>
+        </div>
+        <div class="box3">
+            <aside class="aside-box">PROCESADOR</aside>
+            <div class="main-box">
+                <label for="Opciones" class="inputs-proce">
+                <input type="radio" id="input-procesadores">AMD
+                <input type="radio" id="input-procesadores">Intel i5
+                <input type="radio" id="input-procesadores">Intel i7
+                </label>
+            </div>
+            
+        </div>
+    </fieldset>
+    <fieldset class="form2"><legend>INDIQUE SUS PREFERENCIAS POR FAVOR</legend>
+        <label for="Opciones" class="inputs-signatures">
+            <input type="radio" class="input-radio">Matematicas
+            <input type="radio" class="input-radio">Historia
+            <input type="radio" class="input-radio">Geografia
+            <input type="radio" class="input-radio">Lengua
+        </label>
+        <label for="info">
+            <div class="inputs-data">
+                <label for="name">Nombre<input type="text" class="input-info"></label>
+                <label for="">Apellidos<input type="text" class="input-info"></label>
+                <label for="email">Email<input type="text" class="input-info"></label>
+            </div>
+            <div class="inputs-others">
+                <label for="color">Elija un color <input type="color" class="input-color"></label>
+                <label for="date">Elija una fecha<input type="date" class="input-date2"></label>
+            </div>
+            <div class="inputs-others2">
+                <select name="" id="" class="input-select">
+                    <option value="">Ingles</option>
+                    <option value="">Español</option>
+                    <option value="">Frances</option>
+                </select>
+                Elija una hora <input type="time" class="input-time">
+                Elija un fichero <input type="file" class="input-file2">
+                <input type="checkbox" class="input-gender">Mujer
+                <input type="checkbox" class="input-gender">Hombre 
+            </div><br><br>
+            <a href="../FV-Sebastian_1y2/index.html">Volver</a>
+        </label>
+    </fieldset>
+    <script src="./main.js"></script>
+</body>
+</html>
